@@ -31,7 +31,9 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Simplicity**: Does the plan adhere to the principle of building a simple calculator with basic operations only?
+- [ ] **Correctness and Reliability**: Does the plan account for accurate calculations and graceful error handling (e.g., division by zero)?
+- [ ] **Test-First Development**: Does the plan incorporate a Test-First Development approach for all functional components?
 
 ## Project Structure
 
